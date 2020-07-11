@@ -28,3 +28,20 @@
 
 ![image](https://user-images.githubusercontent.com/14293805/87227440-41d44900-c39b-11ea-8cd2-ca675ecdaeaa.png)
 
+
+***
+# Le hammer
+
+C'est un outil très utile pour miner. Au lieu de casser block par block, ça vous cassera 3x3 et 1 de profondeur.
+Il mine stone, cobblestone, etc mais pas les minerais. Voir image dessous.
+
+![image](https://user-images.githubusercontent.com/14293805/87227578-4c431280-c39c-11ea-9493-c1fdbfb1d02b.png)
+
+
+La seule solution de l'obtenir c'est de dropper un block de fer + pioche fer minimum sur une table d'enchant et être level 10. Ça fusionnera et vous marquera en violet que cet outil est enchanté avec Hammer.
+
+
+![image](https://user-images.githubusercontent.com/14293805/87227535-fff7d280-c39b-11ea-8f5a-3ad25132891d.png)
+
+[Lien du datapack](https://www.planetminecraft.com/data-pack/hammer-datapack/).
+
