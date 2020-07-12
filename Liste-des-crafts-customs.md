@@ -39,7 +39,7 @@ Il mine stone, cobblestone, etc mais pas les minerais. Voir image dessous.
 
 
 La seule solution de l'obtenir c'est de dropper un block de fer + pioche fer minimum sur une table d'enchant et être level 10. Ça fusionnera et vous marquera en violet que cet outil est enchanté avec Hammer.
-
+Marche avec les enchants. 
 
 ![image](https://user-images.githubusercontent.com/14293805/87227535-fff7d280-c39b-11ea-8f5a-3ad25132891d.png)
 
