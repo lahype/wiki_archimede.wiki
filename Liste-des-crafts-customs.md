@@ -16,6 +16,8 @@
 
 ![image](https://user-images.githubusercontent.com/14293805/87227298-67148780-c39a-11ea-890d-0af227ce53fb.png)
 
+Tout les dérivés d'armures de chevaux. 
+
 ![image](https://user-images.githubusercontent.com/14293805/87227357-b2c73100-c39a-11ea-9cd4-6510c2c3160e.png)
 
 ![image](https://user-images.githubusercontent.com/14293805/87227373-ca9eb500-c39a-11ea-8e3e-aeb43c47065a.png)
