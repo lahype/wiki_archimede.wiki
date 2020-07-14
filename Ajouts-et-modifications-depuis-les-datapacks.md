@@ -27,7 +27,7 @@ Ps : La monnaie primaire sur le serveur est le diamant.
 
 Contrairement au vanilla pur, il y a X% de joueurs qui doivent dormir pour passer la nuit et non la totalité. Plus besoin de se déconnecter du serveur ou d'écrire dans le chat "je n'ai pas de lit".
 
-## Oust Enderman
+## Oust Enderman
 
 Ces bestioles ne peuvent plus prendre de blocks dans leur main.
 
