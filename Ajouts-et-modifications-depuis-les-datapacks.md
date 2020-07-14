@@ -19,7 +19,7 @@ Quand vous tuez un joueur, vous avez 100% de chance de dropper sa tête. Quant-a
 
 ## Gems ça !
 
-Vous avez des gems d'un peu toute les couleurs. Elles peut pour servir de décoration ou de monnaie d'échange sur le serveur. 
+Vous avez des gems d'un peu toute les couleurs. Elles peuvent vous servir de décoration ou de monnaie d'échange sur le serveur. 
 
 Ps : La monnaie primaire sur le serveur est le diamant. 
 
