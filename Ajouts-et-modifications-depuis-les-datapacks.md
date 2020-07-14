@@ -40,7 +40,7 @@ Tout les villages sont nettement plus beau.
 
 ## Woodland Mansions
 
-Les mansions ont étés modifiés, si vous en trouvez-une, vous allez voir quelques détails bien sympathique. 
+Les mansions ont étés modifiés, si vous en trouvez une, vous allez voir quelques détails bien sympathique. 
 
 ## Les pillagers
 
