@@ -16,6 +16,9 @@ Nommez avec un **nametag** un mob avec `silence` ou  `silence me` et il ne fera 
 
 Quand vous tuez un joueur, vous avez 100% de chance de dropper sa tête. Quant-aux mobs, ça dépends de la rareté. [Vidéo de présentation](https://www.youtube.com/watch?v=C04fwclOdQo).
 
+## Dragon et Co
+
+Tuez le dragon et il vous droppera l’œuf et une paire d'Elytra. 
 
 ## Gems ça !
 
